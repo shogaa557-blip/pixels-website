@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIXELS Links</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE friendly, quick, one thumb
+   IDEA the PIXELS logo card: white card, pixel squares, gold and teal
+   PICTURE the logo itself at the top of a phone-sized card
+   COLOUR teal ground, white card, gold buttons accent
+   TYPE Manrope + Cairo
+   LAYOUT one centred column, big tap targets */
+:root{color-scheme:light;--teal:#1c9ba3;--gold:#f8ba16;--ink:#13282b}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:var(--teal);color:var(--ink);font:16px/1.5 Manrope,Cairo,system-ui,sans-serif;display:grid;place-items:start center;padding:28px 16px 40px;overflow-x:clip;position:relative}
+.px{position:fixed;display:block}
+.card{position:relative;width:100%;max-width:440px;background:#fff;border-radius:24px;padding:26px 20px 22px;box-shadow:0 30px 60px -24px rgb(0 0 0/.45);text-align:center}
+.card img{width:230px;max-width:80%;height:auto}
+.tag{margin:6px 0 4px;font-weight:800;font-size:17px}
+.sub{margin:0 0 20px;color:#5a6d70;font-size:14px}
+.lg{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.lg button{border:1.5px solid #dde8e8;background:#fff;border-radius:10px;min-width:46px;min-height:38px;font:800 13px Manrope,Cairo,sans-serif;color:var(--ink);cursor:pointer}
+.lg button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.links{display:grid;gap:10px}
+.links a{display:flex;align-items:center;gap:14px;min-height:58px;padding:0 16px;border-radius:14px;text-decoration:none;color:var(--ink);font-weight:800;font-size:16px;background:#f2f8f8;border:1.5px solid #e1eeee;text-align:start}
+.links a:hover{border-color:var(--teal)}
+.links a.main{background:var(--gold);border-color:var(--gold)}
+.links i{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#fff;flex:none;color:var(--teal)}
+.links a.main i{color:#128c7e}
+.links a.vbr{background:#7360f2;border-color:#7360f2;color:#fff}.links a.vbr i{color:#7360f2}
+.links svg{width:20px;height:20px}
+.links>a>span{flex:1;display:grid}
+.links small{font-weight:600;font-size:13px;opacity:.75;direction:ltr;unicode-bidi:isolate;text-align:start}
+.links b{width:9px;height:9px;transform:rotate(45deg);border-top:2.5px solid currentColor;border-inline-end:2.5px solid currentColor;opacity:.5}
+[dir=rtl] .links b{transform:rotate(-135deg)}
+.foot{margin:18px 0 0;font-size:13px;color:#7a8b8d}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<span class="px" style="width:70px;height:70px;background:var(--gold);top:6%;left:6%"></span>
+<span class="px" style="width:34px;height:34px;background:#fff;opacity:.3;top:16%;left:14%"></span>
+<span class="px" style="width:54px;height:54px;background:var(--gold);bottom:8%;right:7%"></span>
+<span class="px" style="width:26px;height:26px;background:#fff;opacity:.3;bottom:18%;right:16%"></span>
+<main class="card">
+  <img src="pixels-logo.png" alt="PIXELS Advertising & Graphic Design">
+  <p class="tag" data-i="tag"></p>
+  <p class="sub" data-i="sub"></p>
+  <div class="lg" role="group" aria-label="Language"><button data-l="bg">БГ</button><button data-l="ar">عربي</button><button data-l="en">EN</button><button data-l="tr">TR</button><button data-l="de">DE</button></div>
+  <nav class="links">
+    <a class="main" href="https://wa.me/359897565191" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></i><span><span data-i="wa_k"></span><small>+359 89 756 5191</small></span><b></b></a>
+    <a class="main" href="https://wa.me/359886685610" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></i><span><span data-i="wa_s"></span><small>+359 88 668 5610</small></span><b></b></a>
+    <a class="vbr" href="viber://chat?number=%2B359897565191"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c5.2 0 8.5 2.6 8.5 8.2S17.2 19 12 19c-.9 0-1.8-.1-2.6-.3L5.5 21.5v-3.9C4 16.2 3.5 14 3.5 10.7 3.5 5.1 6.8 2.5 12 2.5z"/><path d="M9.2 7.4c.4-.2.8 0 1 .3l.7 1.3c.2.3.1.7-.2.9l-.5.4c.4 1.1 1.3 2 2.4 2.4l.4-.5c.2-.3.6-.4.9-.2l1.3.7c.4.2.5.6.3 1-.5 1-1.6 1.5-2.6 1.1-2.3-.8-4.1-2.6-4.9-4.9-.3-1 .2-2 1.2-2.5z" fill="currentColor" stroke="none"/></svg></i><span><span>Viber · <span data-i="vk"></span></span><small>+359 89 756 5191</small></span><b></b></a>
+    <a class="vbr" href="viber://chat?number=%2B359886685610"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c5.2 0 8.5 2.6 8.5 8.2S17.2 19 12 19c-.9 0-1.8-.1-2.6-.3L5.5 21.5v-3.9C4 16.2 3.5 14 3.5 10.7 3.5 5.1 6.8 2.5 12 2.5z"/><path d="M9.2 7.4c.4-.2.8 0 1 .3l.7 1.3c.2.3.1.7-.2.9l-.5.4c.4 1.1 1.3 2 2.4 2.4l.4-.5c.2-.3.6-.4.9-.2l1.3.7c.4.2.5.6.3 1-.5 1-1.6 1.5-2.6 1.1-2.3-.8-4.1-2.6-4.9-4.9-.3-1 .2-2 1.2-2.5z" fill="currentColor" stroke="none"/></svg></i><span><span>Viber · <span data-i="vs"></span></span><small>+359 88 668 5610</small></span><b></b></a>
+    <a href="index.html" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg></i><span data-i="web"></span><b></b></a>
+    <a href="index.html#pricing" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L2 12V2h10l8.6 8.6a2 2 0 010 2.8z"/><circle cx="7" cy="7" r="1.5"/></svg></i><span data-i="pr"></span><b></b></a>
+    <a href="https://www.instagram.com/pixels.design3/" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></i><span>Instagram · @pixels.design3</span><b></b></a>
+    <a href="https://www.facebook.com/pixels.design3" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H8v3.5h2V22h4V11.5h2.8l.5-3.5z"/></svg></i><span>Facebook · PIXELS</span><b></b></a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Plovdiv%2C+Bulgaria" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></i><span data-i="map"></span><b></b></a>
+  </nav>
+  <p class="foot">PIXELS · Plovdiv</p>
+</main>
+<script>
+{
+const T={bg:{vk:"Каролина",vs:"Шуджа",tag:"Рекламна агенция и графичен дизайн",sub:"Лога · Визитки · Брошури · Сайтове · Видео · Печат",wa_k:"Каролина · БГ / EN",wa_s:"Шуджа · العربية",web:"Нашият сайт",pr:"Цени и пакети",map:"Пловдив, България"},
+ar:{vk:"كارولينا",vs:"شجاع",tag:"وكالة إعلان وتصميم جرافيك",sub:"شعارات · كروت · بروشورات · مواقع · فيديو · طباعة",wa_k:"كارولينا · البلغارية والإنجليزية",wa_s:"شجاع · العربية",web:"موقعنا",pr:"الأسعار والباقات",map:"بلوفديف، بلغاريا"},
+tr:{vk:"Karolina",vs:"Shujaa",tag:"Reklam ve grafik tasarım ajansı",sub:"Logolar · Kartvizitler · Broşürler · Web siteleri · Video · Baskı",wa_k:"Karolina · Bulgarca / İngilizce",wa_s:"Shujaa · Arapça",web:"Web sitemiz",pr:"Fiyatlar ve paketler",map:"Filibe (Plovdiv), Bulgaristan"},
+de:{vk:"Karolina",vs:"Shujaa",tag:"Werbe- und Grafikdesign-Agentur",sub:"Logos · Visitenkarten · Broschüren · Websites · Video · Druck",wa_k:"Karolina · Bulgarisch / Englisch",wa_s:"Shujaa · Arabisch",web:"Unsere Website",pr:"Preise und Pakete",map:"Plowdiw, Bulgarien"},
+en:{vk:"Karolina",vs:"Shujaa",tag:"Advertising & graphic design agency",sub:"Logos · Cards · Brochures · Websites · Video · Print",wa_k:"Karolina · Bulgarian / English",wa_s:"Shujaa · Arabic",web:"Our website",pr:"Prices and packages",map:"Plovdiv, Bulgaria"}};
+let L=(()=>{try{const s=localStorage.getItem("pixels-links");if(s&&T[s])return s}catch(e){}const n=(navigator.language||"").slice(0,2);return T[n]?n:"bg"})();
+function apply(){document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-i]").forEach(e=>e.textContent=T[L][e.dataset.i]);
+ document.querySelectorAll(".lg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L))}
+document.querySelectorAll(".lg button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("pixels-links",L)}catch(e){}apply()}));
+apply();
+}
+</script>
+</body>
+</html>
